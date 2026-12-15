@@ -1,0 +1,7 @@
+{
+  "description": "Both branches edit the same function on lines far enough apart to merge.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": false
+}

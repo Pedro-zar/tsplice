@@ -1,0 +1,7 @@
+{
+  "description": "An enum and a class are added at the same place by different branches.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

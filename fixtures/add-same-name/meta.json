@@ -1,0 +1,7 @@
+{
+  "description": "Both branches add a function with the same name and different bodies.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 1,
+  "gitConflicts": true
+}

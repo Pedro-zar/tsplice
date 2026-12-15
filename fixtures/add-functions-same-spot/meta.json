@@ -1,0 +1,7 @@
+{
+  "description": "Both branches append a different function at the end of the file.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

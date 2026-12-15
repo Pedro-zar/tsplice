@@ -1,0 +1,7 @@
+{
+  "description": "Ours rewrites the doc comment, theirs changes the signature on the adjacent line.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": false
+}

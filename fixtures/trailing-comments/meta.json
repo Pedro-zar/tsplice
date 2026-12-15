@@ -1,0 +1,7 @@
+{
+  "description": "Header, same-line and closing comments stay attached to the right declarations.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

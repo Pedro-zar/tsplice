@@ -1,0 +1,7 @@
+{
+  "description": "Ours deletes a function that theirs edited: a real conflict.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 1,
+  "gitConflicts": true
+}

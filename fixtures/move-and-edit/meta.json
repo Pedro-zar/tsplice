@@ -1,0 +1,7 @@
+{
+  "description": "Theirs moves a helper to the top of the file while ours edits its body.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

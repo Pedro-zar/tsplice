@@ -1,0 +1,7 @@
+{
+  "description": "TSX: each branch adds a component and the hook it needs.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

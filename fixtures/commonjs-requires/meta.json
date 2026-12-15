@@ -1,0 +1,7 @@
+{
+  "description": "CommonJS: each branch adds a require and a function; module.exports is untouched.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

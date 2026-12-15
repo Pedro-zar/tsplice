@@ -1,0 +1,7 @@
+{
+  "description": "One function is edited differently on the same line; everything else still merges.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 1,
+  "gitConflicts": true
+}

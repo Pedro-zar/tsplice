@@ -1,0 +1,7 @@
+{
+  "description": "Ours deletes a function; theirs adds a new one right after it.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 0,
+  "gitConflicts": true
+}

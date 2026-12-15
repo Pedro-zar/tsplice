@@ -1,0 +1,7 @@
+{
+  "description": "Ours does not parse, so the file is merged line by line.",
+  "strategy": "line",
+  "fallbackReason": "syntax errors in ours",
+  "conflicts": 0,
+  "gitConflicts": false
+}

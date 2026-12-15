@@ -1,0 +1,7 @@
+{
+  "description": "Both branches rewrite the same unnamed statement: one conflict, never two copies.",
+  "strategy": "structural",
+  "fallbackReason": null,
+  "conflicts": 1,
+  "gitConflicts": true
+}
